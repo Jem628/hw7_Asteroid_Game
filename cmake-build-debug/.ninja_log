@@ -1,0 +1,12 @@
+# ninja log v6
+57	1127	7546291634123838	CMakeFiles/Asteroids.dir/main.cpp.obj	a573dedb92261784
+1130	1801	7546291644905865	Asteroids.exe	6d8ccc7de14f3aaf
+85	1042	7546077975015977	CMakeFiles/Asteroids.dir/Animation.cpp.obj	15068a1d073a351d
+79	1187	7546254248284222	CMakeFiles/Asteroids.dir/asteroid.cpp.obj	6a0b18405a892d7c
+78	1166	7546272874023117	CMakeFiles/Asteroids.dir/bullet.cpp.obj	d789a893a23045a
+38	2109	7553770796652380	build.ninja	a4d60530f8853938
+55	888	7546275708344641	CMakeFiles/Asteroids.dir/player.cpp.obj	c68fcdd829b87fcf
+86	980	7546087029701514	CMakeFiles/Asteroids.dir/Entity.cpp.obj	7292056d982f9a1f
+69	1163	7546272437442875	CMakeFiles/Asteroids.dir/UFO.cpp.obj	ee73b5afbe80c49e
+33	1099	7553770863530100	CMakeFiles/Asteroids.dir/main.cpp.obj	a573dedb92261784
+1103	1852	7553770874155496	Asteroids.exe	6d8ccc7de14f3aaf
